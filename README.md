@@ -11,6 +11,8 @@ A macOS menu bar application that displays the current Atlassian (TEAM) stock pr
 - 🖱️ Click to refresh manually
 - ℹ️ Tooltip with last update time
 - 🚫 No dock icon (menu bar only app)
+- 🚀 Launch at login option (auto-start with macOS)
+- ⚙️ Built-in preferences with checkbox control
 
 ## Requirements
 

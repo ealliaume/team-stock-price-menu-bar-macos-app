@@ -78,6 +78,11 @@ struct StockPriceView: View {
             
             Divider()
             
+            // Preferences
+            PreferencesView()
+            
+            Divider()
+            
             // Quit button
             Button("Quit") {
                 NSApplication.shared.terminate(nil)
